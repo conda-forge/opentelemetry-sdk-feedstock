@@ -1,4 +1,4 @@
-{% set version = "1.46.1" %}
+{% set version = "1.46.2" %}
 
 package:
   name: opentelemetry-sdk
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-sdk/opentelemetry_sdk-{{ version }}.tar.gz
-  sha256: 11de3f580ca275c8b7e57429c74edb5cea129f5d23222055380be67a683940ce
+  sha256: b7d4f1089b9ffcd76a786c3531a9b781bfa546204828fb154d6b5900bf62c8da
 
 build:
   noarch: python
@@ -21,8 +21,8 @@ requirements:
   run:
     - typing_extensions >=4.5.0
     - python >={{ python_min }}
-    - opentelemetry-api ==1.46.1
-    - opentelemetry-semantic-conventions ==0.67b1
+    - opentelemetry-api ==1.46.2
+    - opentelemetry-semantic-conventions ==0.67b2
     - typing-extensions >=4.5.0
     # - typing_extensions >=4.5.0
     # - pyyaml >=6.0
